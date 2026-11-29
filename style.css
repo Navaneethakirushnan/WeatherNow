@@ -98,3 +98,24 @@ body {
         padding: 20px;
     }
 }
+/* Loading and Error Messages */
+#loading {
+    color: #3498db;
+    font-weight: bold;
+}
+
+#error {
+    color: red;
+    font-weight: bold;
+}
+
+/* Initially hide weather information */
+.weather-info {
+    display: none;
+}
+
+/* Disabled search button */
+.search-box button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
