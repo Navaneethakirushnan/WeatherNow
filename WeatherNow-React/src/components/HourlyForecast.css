@@ -1,0 +1,50 @@
+
+.hourly-section {
+  margin-top: 5px;
+}
+
+.hourly-container {
+  display: flex;
+  gap: 13px;
+  overflow-x: auto;
+  padding: 5px 2px 18px;
+  scrollbar-width: thin;
+  scrollbar-color: #355477 transparent;
+}
+
+.hourly-card {
+  min-width: 105px;
+  padding: 20px 12px;
+  background: #111f35;
+  border: 1px solid #223651;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  transition: 0.2s;
+}
+
+.hourly-card:hover {
+  background: #172b48;
+  border-color: #3b82f6;
+  transform: translateY(-3px);
+}
+
+.hourly-card > p {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.hourly-icon {
+  font-size: 29px;
+}
+
+.hourly-card h3 {
+  font-size: 23px;
+}
+
+.rain-chance {
+  font-size: 11px;
+  color: #60a5fa;
+}
